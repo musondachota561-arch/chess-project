@@ -1,5 +1,10 @@
 body {
-  background-color: #e7e1e8;
+    background-image: url("back-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
 }
 
 h1 {
@@ -27,14 +32,8 @@ ul {
   padding: 0;
 }
 
-li a:hover {   
-  color: #05f559;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
 nav {
-  background-color: #c7d9aa;
+  background-color: #e9c18f;
   padding: 10px;
   text-align: center;
   font-family: Arial, sans-serif;
@@ -46,6 +45,7 @@ nav a {
   margin: 0 15px;
   font-weight: bold;
   transition: color 0.3s ease;
+  padding: 15px;
 }
 
 nav a:hover {
@@ -58,6 +58,23 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+li {
+  flex: 1 1 calc(33.333% - 10px);
+  background-color: #b4dff1;
+  padding: 10px;
+  border: 1px solid black;
+  text-align: center;
+  box-sizing: border-box;
+  margin: 1px;
+}
+
 
 footer {
   background-color: #c7d9aa;
@@ -74,4 +91,22 @@ footer p {
 
 footer p:hover {
   color: #ff5733;
+}
+
+.source a {
+  color: #3403f8;
+  text-decoration: none;
+  text-align: center;
+  padding: 10px;
+  transition: color o.3s ease;
+
+}
+
+.source a:hover{
+  color:chartreuse
+
+}
+
+.rule {
+  font-style: italic;
 }
