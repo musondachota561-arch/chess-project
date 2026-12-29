@@ -7,6 +7,12 @@ body {
 
 }
 
+@media (max-width: 600px) {
+  p {
+    color: red;
+  }
+}
+
 h1 {
   color: #000000;
   font-family: Arial, sans-serif;
@@ -19,7 +25,7 @@ h2 {
 }
 
 .card {
-  background-color: #e777ef;
+  background-color: #ffffff;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   padding: 20px;
@@ -27,17 +33,6 @@ h2 {
   max-width: 600px;
 }
 
-ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-nav {
-  background-color: #f98a03;
-  padding: 10px;
-  text-align: center;
-  font-family: Arial, sans-serif;
-}
 
 nav a {
   color: #0386ea;
@@ -49,7 +44,18 @@ nav a {
 }
 
 nav a:hover {
-  color: #ff5733;
+  color: #ffffff;
+}
+
+.chess {
+  flex: 1px;
+  background-color: #000000;
+  padding: 5px;
+  border: 5px solid black;
+  text-align: center;
+  box-sizing: border-box;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
 }
 
 img {
@@ -62,18 +68,22 @@ img {
 ol {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 15px;
 }
 
 li {
-  flex: 1 1 calc(33.333% - 10px);
-  background-color: #b4dff1;
-  padding: 10px;
+  flex: 15px;
+  background-color: #e0f7fa;
+  padding: 7px;
   border: 1px solid black;
   text-align: center;
   box-sizing: border-box;
-  margin: 1px;
+  border-radius: 2px;
+  margin: 10px;
+  list-style-position: inside;
+
 }
+
 
 
 footer {
@@ -98,15 +108,40 @@ footer p:hover {
   text-decoration: none;
   text-align: center;
   padding: 10px;
-  transition: color o.3s ease;
+  transition: color 0.3s ease;
 
 }
 
 .source a:hover{
-  color:chartreuse
+  color:rgb(255, 98, 0)
 
 }
+
 
 .rule {
-  font-style: italic;
+  flex: 15px;
+  background-color: #f6fae0;
+  padding: 10px;
+  border: 1px solid black;
+  text-align: left;
+  box-sizing: border-box;
+  border-radius: 2px;
+  margin: 20px;
+  flex-direction: column;
+  font-style: italic
 }
+
+.world-chess {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  
+}
+

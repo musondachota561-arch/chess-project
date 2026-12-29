@@ -4,17 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+
     <title>The World of Chess</title>
   </head>
   <body>
     <header>
       <h1>The World of Chess</h1>
       <nav>
-        <a href="#about">About chess</a>
-        <a href="#history">History of chess</a>
-        <a href="#rules">Rules of chess</a>
-        <a href="#resources">Resources</a>
-        <a href="#important-pieces">Important Pieces</a>
+        <div class="world-chess">
+          <div class= "chess"><a href="#about">About chess</a></div>
+          <div class="chess"><a href="#history">History of chess</a></div>
+          <div class="chess"><a href="#rules">Rules of chess</a></div>
+          <div class="chess"><a href="#resources">Resources</a></div>
+          <div class="chess"><a href="#important-pieces">Important Pieces</a></div>
+          <div class="chess"><a href="#registor">Registration</a></div>
+        </div>
       </nav>
     </header>
 
@@ -43,12 +47,12 @@
 
       <section id="rules" class="card">
         <h2>Rules of Chess</h2>
-        <div class="rule">
-          <p>Chess is played by two players</p>
-          <p>The objective is to checkmate the opponent's king</p>
-          <p>Each player has 16 pieces</p>
-          <p>Each piece moves in its specific way</p>
-        </div>
+          <ul class="rule-u">
+            <li class="rule">Chess is played by two players</li>
+            <li class="rule">The objective is to checkmate the opponent's king</li>
+            <li class="rule">Each player has 16 pieces</li>
+            <li class="rule">Each piece moves in its specific way</li>
+          </ul>    
       </section>
 
       <section id="resources" class="card">
@@ -75,6 +79,22 @@
           <li>Knight</li>
           <li>Pawn</li>
           </ol>
+      </section>
+
+      <section id="registor" class="card">
+        <h2>Registration</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required/>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required/>
+
+        <label for="country">Country:</label>
+        <input type="text" id="country" name="country" required/>
+
+        <button type="submit">submit</button>
+      </form>
       </section>
     </main>
     <footer>
