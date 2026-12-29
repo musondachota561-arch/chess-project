@@ -1,16 +1,9 @@
 body {
-    background-image: url("back-image.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-
-}
-
-@media (max-width: 600px) {
-  p {
-    color: red;
-  }
+  background-image: url("back-image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 h1 {
@@ -32,7 +25,6 @@ h2 {
   margin: 20px auto;
   max-width: 600px;
 }
-
 
 nav a {
   color: #0386ea;
@@ -80,10 +72,7 @@ li {
   border-radius: 2px;
   margin: 10px;
   list-style-position: inside;
-
 }
-
-
 
 footer {
   background-color: #09fb5d;
@@ -108,17 +97,13 @@ footer p:hover {
   text-align: center;
   padding: 10px;
   transition: color 0.3s ease;
-
 }
 
-.source a:hover{
-  color:rgb(255, 98, 0)
-
+.source a:hover {
+  color: rgb(255, 98, 0);
 }
-
 
 .rule {
-  flex: 15px;
   background-color: #f6fae0;
   padding: 10px;
   border: 1px solid black;
@@ -126,8 +111,7 @@ footer p:hover {
   box-sizing: border-box;
   border-radius: 2px;
   margin: 20px;
-  flex-direction: column;
-  font-style: italic
+  font-style: italic;
 }
 
 .world-chess {
@@ -140,7 +124,10 @@ form {
   display: flex;
   flex-direction: column;
   gap: 10px;
-
-  
 }
 
+@media (max-width: 600px) {
+  .world-chess{
+    flex-direction: column; 
+ }
+}
